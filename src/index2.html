@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index2.html">
+</head>
+
+<body class="min-h-screen flex flex-col">
+   <header class="bg-verde text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-1">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <img class="w-24 h-" src="2dea05a0-57e5-43f7-aae5-e66af40c9a16-removebg-preview.png" alt="logo">
+            
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="../index.html" class="hover:text-dourado transition-colors">Início</a>
+                    <a href="index2.html" class="hover:text-dourado transition-colors">Coleções</a>
+                    <a href="#" class="hover:text-dourado transition-colors">Anéis</a>
+                    <a href="#" class="hover:text-dourado transition-colors">Colares</a>
+                    <a href="#" class="hover:text-dourado transition-colors">Brincos</a>
+                    <a href="#" class="hover:text-dourado transition-colors">Sobre</a>
+                </nav>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 hover:text-dourado">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                    <button class="p-2 hover:text-dourado">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                        </svg>
+                    </button>
+                    <button class="md:hidden p-2 hover:text-dourado">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- iconis de categoria-->
+
+    </header>
+        <section class="py-16 bg-[#DCDCDC] p-6 shadow-lg" >
+        <div class="container mx-auto px-4">
+            <h2 class="font-display text-4xl text-center text-verde mb-12">Coleções</h2>
+            
+            <a href="essencia_dos_deuses.html"><div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-lg shadow-lg hover-scale">
+                    <img src="img_categorias/essencia dos deuses.png" alt="Coleção de anéis Artemis com designs modernos e clássicos em ouro e prata com pedras preciosas" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-display font-semibold">Essência dos Deuses</h3>
+                    </div>
+                </div> </a>
+                
+               <a href="primavera.html"> <div class="group relative overflow-hidden rounded-lg shadow-lg hover-scale">
+                    <img src="img_categorias/primavera.png" alt="Colares delicados Artemis com pingentes elaborados e correntes finas em metais nobres" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-display font-semibold">Primavera</h3>
+                    </div>
+                </div> </a>
+                
+                <a href="reino_de_hades.html"> <div class="group relative overflow-hidden rounded-lg shadow-lg hover-scale">
+                 <img src="img_categorias/reino de hades.png" alt="Brincos Artemis variados incluindo studs, argolas e peças statement com detalhes refinados" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-display font-semibold">Reino de Hades</h3> 
+                    </div>
+                </div></a>
+
+               <a href="raizes_que_cotam.html"> <div class="group relative overflow-hidden rounded-lg shadow-lg hover-scale">
+                    <img src="img_categorias/raizes que cantam.png" alt="Brincos Artemis variados incluindo studs, argolas e peças statement com detalhes refinados" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-display font-semibold">Raizes que Contam</h3>
+                    </div>
+                </div></a>
+
+                <div class="group relative overflow-hidden rounded-lg shadow-lg hover-scale">
+                    <img src="img_categorias/preto.jpg" alt="Brincos Artemis variados incluindo studs, argolas e peças statement com detalhes refinados" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-display font-semibold">#######</h3>
+                    </div>
+                </div></a>
+
+                <div class="group relative overflow-hidden rounded-lg shadow-lg hover-scale">
+                    <img src="img_categorias/preto.jpg" alt="Brincos Artemis variados incluindo studs, argolas e peças statement com detalhes refinados" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-display font-semibold">#######</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- footer -->
+    <footer class="bg-verde text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-display text-2xl text-dourado mb-4">Artemis</h3>
+                    <p class="opacity-80">
+                        Transformando momentos em eternidade através da ourivesaria fina.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Produtos</h4>
+                    <ul class="space-y-2 opacity-80">
+                        <li><a href="#" class="hover:text-dourado">Anéis</a></li>
+                        <li><a href="#" class="hover:text-dourado">Colares</a></li>
+                        <li><a href="#" class="hover:text-dourado">Brincos</a></li>
+                        <li><a href="#" class="hover:text-dourado">Pulseiras</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Suporte</h4>
+                    <ul class="space-y-2 opacity-80">
+                        <li><a href="#" class="hover:text-dourado">Central de Ajuda</a></li>
+                        <li><a href="#" class="hover:text-dourado">Trocas e Devoluções</a></li>
+                        <li><a href="#" class="hover:text-dourado">Garantia</a></li>
+                        <li><a href="#" class="hover:text-dourado">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Contato</h4>
+                    <div class="space-y-2 opacity-80">
+                        <p>Rua das Joias, 156</p>
+                        <p>São Paulo - SP</p>
+                        <p>turmaespro16429@gmail.com</p>
+                        <p>(11) 9577-5468</p>
+                    </div>
+                </div>
+            </div>
+            
+           <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="opacity-80">© 2024 Artemis Joias. Todos os direitos reservados.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="https://www.instagram.com/artemis_oficial25/" class="hover:text-dourado">
+                        <svg class="w-7 h-6" fill="currentColor" viewBox="0 0 28 29">
+                            <path d="M16.003 2.003c-7.732 0-14 6.268-14 14 0 2.73.786 5.27 2.146 7.416L2 30l6.744-2.114A13.93 13.93 0 0 0 16.003 30c7.732 0 14-6.268 14-14s-6.268-13.997-14-13.997zm0 25.49a11.44 11.44 0 0 1-5.846-1.6l-.42-.25-4.002 1.254 1.304-3.898-.274-.4a11.468 11.468 0 1 1 9.238 4.894zm6.29-8.602c-.343-.172-2.033-1.003-2.348-1.118-.315-.115-.545-.172-.774.172-.23.343-.888 1.118-1.09 1.346-.2.23-.4.258-.744.086-.343-.172-1.45-.535-2.762-1.704-1.02-.91-1.708-2.033-1.908-2.376-.2-.343-.022-.53.15-.702.156-.155.343-.4.515-.6.172-.2.23-.343.343-.572.115-.23.057-.43-.028-.602-.086-.172-.774-1.863-1.06-2.548-.28-.672-.566-.58-.774-.59h-.66c-.23 0-.602.086-.916.43-.315.343-1.202 1.175-1.202 2.863 0 1.69 1.23 3.32 1.403 3.55.172.23 2.42 3.7 5.86 5.187.818.353 1.456.563 1.953.72.82.26 1.566.224 2.156.136.658-.098 2.033-.83 2.32-1.633.287-.803.287-1.49.2-1.633-.086-.143-.315-.23-.658-.4z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/artemis_oficial25/" class="hover:text-dourado">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/artemis-oficial/" class="hover:text-dourado">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+    <script>
+        // Script para funcionalidades básicas
+        document.addEventListener('DOMContentLoaded', function() {
+            // Simulação de carrinho
+            const cartButtons = document.querySelectorAll('button:contains("Comprar")');
+            cartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    alert('Produto adicionado ao carrinho!');
+                });
+            });
+            
+            // Newsletter
+            const newsletterForm = document.querySelector('input[type="email"]');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        e.preventDefault();
+                        alert('Obrigado por se inscrever em nossa newsletter!');
+                        this.value = '';
+                    }
+                });
+            }
+        });
+    </script>
+
+<!-- ================= CHATBOT ARTEMIS ================= -->
+
+<div id="artemis-chatbot">
+
+    <!-- BOTÃO -->
+    <button id="artemis-chat-btn">
+
+        <img
+            src="ChatGPT Image 28 de mai. de 2026, 21_58_49.png"
+            alt="Chat Artemis"
+        >
+
+    </button>
+
+    <!-- CHAT -->
+    <div id="artemis-chat-box" class="artemis-hidden">
+
+        <!-- HEADER -->
+        <div id="artemis-chat-header">
+            Artemis Assistente
+        </div>
+
+        <!-- MENSAGENS -->
+        <div id="artemis-chat-messages"></div>
+
+        <!-- INPUT -->
+        <div id="artemis-chat-input-area">
+
+            <input
+                type="text"
+                id="artemis-chat-input"
+                placeholder="Digite sua mensagem..."
+            >
+
+            <button id="artemis-send-btn">
+                ➤
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+/* ================= CHATBOT ================= */
+
+#artemis-chatbot{
+
+    position:fixed;
+    bottom:20px;
+    right:20px;
+
+    z-index:999999;
+
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+
+    font-family:'Montserrat', sans-serif;
+
+}
+
+/* ================= BOTÃO ================= */
+
+#artemis-chat-btn{
+
+    width:70px;
+    height:70px;
+
+    border:none;
+    border-radius:50%;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    background:none;
+
+    padding:0;
+
+    margin-bottom:10px;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,.25);
+
+}
+
+#artemis-chat-btn img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+/* ================= CHAT ================= */
+
+#artemis-chat-box{
+
+    width:290px;
+    height:400px;
+
+    background:white;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    display:flex;
+    flex-direction:column;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.18);
+
+}
+
+.artemis-hidden{
+
+    display:none !important;
+
+}
+
+/* ================= HEADER ================= */
+
+#artemis-chat-header{
+
+    background:
+    linear-gradient(
+        135deg,
+        #173126,
+        #254736
+    );
+
+    color:white;
+
+    padding:16px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    font-size:18px;
+
+}
+
+/* ================= MENSAGENS ================= */
+
+#artemis-chat-messages{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:15px;
+
+    background:#f7f7f7;
+
+}
+
+.artemis-bot,
+.artemis-user{
+
+    padding:12px 14px;
+
+    border-radius:16px;
+
+    margin-bottom:10px;
+
+    max-width:85%;
+
+    font-size:13px;
+
+    line-height:1.5;
+
+}
+
+.artemis-bot{
+
+    background:white;
+
+    color:#333;
+
+    box-shadow:
+    0 2px 8px rgba(0,0,0,.05);
+
+}
+
+.artemis-user{
+
+    background:
+    linear-gradient(
+        135deg,
+        #173126,
+        #254736
+    );
+
+    color:white;
+
+    margin-left:auto;
+
+}
+
+/* ================= INPUT ================= */
+
+#artemis-chat-input-area{
+
+    display:flex;
+
+    border-top:1px solid #eee;
+
+    background:white;
+
+}
+
+#artemis-chat-input{
+
+    flex:1;
+
+    border:none;
+
+    padding:14px;
+
+    outline:none;
+
+    font-size:13px;
+
+}
+
+#artemis-send-btn{
+
+    width:55px;
+
+    border:none;
+
+    background:
+    linear-gradient(
+        135deg,
+        #173126,
+        #254736
+    );
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+/* ================= BOTÕES ================= */
+
+.artemis-option-btn{
+
+    border:none;
+
+    padding:10px 14px;
+
+    border-radius:12px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #173126,
+        #254736
+    );
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:12px;
+
+    margin:4px;
+
+}
+
+</style>
+
+<script>
+
+/* ================= ELEMENTOS ================= */
+
+const artemisBtn =
+document.getElementById("artemis-chat-btn");
+
+const artemisBox =
+document.getElementById("artemis-chat-box");
+
+const artemisMessages =
+document.getElementById("artemis-chat-messages");
+
+const artemisInput =
+document.getElementById("artemis-chat-input");
+
+const artemisSend =
+document.getElementById("artemis-send-btn");
+
+/* ================= ABRIR CHAT ================= */
+
+artemisBtn.addEventListener("click", () => {
+
+    artemisBox.classList.toggle("artemis-hidden");
+
+});
+
+/* ================= CATÁLOGO REAL DO SITE ================= */
+
+const catalogo = {
+
+    "Essencia dos Deuses": [
+
+        {
+            nome: "Atenas Classica",
+            descricao:
+            "Peça exclusiva da coleção Essencia dos Deuses."
+        },
+
+        {
+            nome: "Verde Imperial",
+            descricao:
+            "Peça exclusiva da coleção Essencia dos Deuses."
+        },
+
+        {
+            nome: "Infinitas Royal",
+            descricao:
+            "Peça exclusiva da coleção Essencia dos Deuses."
+        },
+
+        {
+            nome: "Coleção Folium Laureate",
+            descricao:
+            "Peça exclusiva da coleção Essencia dos Deuses."
+        }
+
+    ],
+
+    "Primavera": [
+
+        {
+            nome: "Astrum Viridis",
+            descricao:
+            "Peça exclusiva da coleção Primavera."
+        },
+
+        {
+            nome: "Névoa de Gaia",
+            descricao:
+            "Peça exclusiva da coleção Primavera."
+        },
+
+        {
+            nome: "Jardim Encantado",
+            descricao:
+            "Peça exclusiva da coleção Primavera."
+        },
+
+        {
+            nome: "Splendore Bianco",
+            descricao:
+            "Peça exclusiva da coleção Primavera."
+        }
+
+    ],
+
+    "Raizes que Contam": [
+
+        {
+            nome: "Raízes de Ébano",
+            descricao:
+            "Peça exclusiva da coleção Raizes que Contam."
+        },
+
+        {
+            nome: "Mappa Aurea",
+            descricao:
+            "Peça exclusiva da coleção Raizes que Contam."
+        },
+
+        {
+            nome: "Ubuntu",
+            descricao:
+            "Peça exclusiva da coleção Raizes que Contam."
+        },
+
+        {
+            nome: "Tambores do Ouro",
+            descricao:
+            "Peça exclusiva da coleção Raizes que Contam."
+        }
+
+    ],
+
+    "Reino de Hades": [
+
+        {
+            nome: "Trono de Hades",
+            descricao:
+            "Peça exclusiva da coleção Reino de Hades."
+        },
+
+        {
+            nome: "Asas do Crepúsculo",
+            descricao:
+            "Peça exclusiva da coleção Reino de Hades."
+        },
+
+        {
+            nome: "Chamas do Submundo",
+            descricao:
+            "Peça exclusiva da coleção Reino de Hades."
+        },
+
+        {
+            nome: "Fúria de Érebo",
+            descricao:
+            "Peça exclusiva da coleção Reino de Hades."
+        }
+
+    ]
+
+};
+
+/* ================= MENSAGENS ================= */
+
+function addMessage(text, type = "bot"){
+
+    const msg =
+    document.createElement("div");
+
+    msg.className =
+    type === "bot"
+    ? "artemis-bot"
+    : "artemis-user";
+
+    msg.innerHTML = text;
+
+    artemisMessages.appendChild(msg);
+
+    artemisMessages.scrollTop =
+    artemisMessages.scrollHeight;
+
+}
+
+/* ================= BOTÕES ================= */
+
+function createButtons(buttons){
+
+    const container =
+    document.createElement("div");
+
+    buttons.forEach(btn => {
+
+        const button =
+        document.createElement("button");
+
+        button.className =
+        "artemis-option-btn";
+
+        button.innerText =
+        btn.text;
+
+        button.onclick =
+        btn.action;
+
+        container.appendChild(button);
+
+    });
+
+    artemisMessages.appendChild(container);
+
+}
+
+/* ================= CATEGORIAS ================= */
+
+function mostrarCategorias(){
+
+    addMessage(
+        "✨ Escolha uma coleção:"
+    );
+
+    const botoes =
+    Object.keys(catalogo).map(categoria => ({
+
+        text: categoria,
+
+        action: () =>
+        mostrarProdutos(categoria)
+
+    }));
+
+    createButtons(botoes);
+
+}
+
+/* ================= PRODUTOS ================= */
+
+function mostrarProdutos(categoria){
+
+    addMessage(
+        `✨ <b>${categoria}</b><br><br>Escolha um produto:`
+    );
+
+    const botoes =
+    catalogo[categoria].map(produto => ({
+
+        text: produto.nome,
+
+        action: () =>
+        mostrarDescricao(produto, categoria)
+
+    }));
+
+    createButtons(botoes);
+
+}
+
+/* ================= DESCRIÇÃO ================= */
+
+function mostrarDescricao(produto, categoria){
+
+    addMessage(`
+
+        <b>✨ Produto:</b>
+        ${produto.nome}
+
+        <br><br>
+
+        <b>📂 Categoria:</b>
+        ${categoria}
+
+        <br><br>
+
+        <b>📝 Descrição:</b><br>
+        ${produto.descricao}
+
+    `);
+
+}
+
+/* ================= RESPOSTAS ================= */
+
+function responderMensagem(texto){
+
+    const txt =
+    texto.toLowerCase();
+
+    for(const categoria in catalogo){
+
+        if(
+            categoria.toLowerCase()
+            .includes(txt)
+        ){
+
+            mostrarProdutos(categoria);
+
+            return;
+
+        }
+
+        for(const produto of catalogo[categoria]){
+
+            if(
+                produto.nome.toLowerCase()
+                .includes(txt)
+            ){
+
+                mostrarDescricao(
+                    produto,
+                    categoria
+                );
+
+                return;
+
+            }
+
+        }
+
+    }
+
+    if(
+        txt.includes("oi") ||
+        txt.includes("olá") ||
+        txt.includes("ola")
+    ){
+
+        addMessage(
+            "✨ Olá! Posso mostrar nossas coleções."
+        );
+
+        mostrarCategorias();
+
+        return;
+
+    }
+
+    if(
+        txt.includes("coleção") ||
+        txt.includes("categoria")
+    ){
+
+        mostrarCategorias();
+
+        return;
+
+    }
+
+    addMessage(
+        "✨ Não encontrei esse produto."
+    );
+
+    mostrarCategorias();
+
+}
+
+/* ================= ENVIAR ================= */
+
+function sendMessage(){
+
+    const text =
+    artemisInput.value.trim();
+
+    if(text === "") return;
+
+    addMessage(text, "user");
+
+    artemisInput.value = "";
+
+    setTimeout(() => {
+
+        responderMensagem(text);
+
+    }, 400);
+
+}
+
+artemisSend.addEventListener(
+    "click",
+    sendMessage
+);
+
+artemisInput.addEventListener(
+    "keypress",
+    (e) => {
+
+        if(e.key === "Enter"){
+
+            sendMessage();
+
+        }
+
+    }
+);
+
+/* ================= MENSAGEM INICIAL ================= */
+
+setTimeout(() => {
+
+    addMessage(
+        "✨ Bem-vindo à Artemis. Escolha uma coleção ou digite um produto."
+    );
+
+    createButtons([
+        {
+            text:"Ver Coleções",
+            action:mostrarCategorias
+        }
+    ]);
+
+}, 500);
+
+</script>
+
+<!-- ================= FIM CHATBOT ================= -->
+
+</body>
+</html>
